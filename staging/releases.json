@@ -808,7 +808,8 @@
             "commit": "71f7119fc",
             "date": "2026-11-05T17:48:18Z",
             "changelog": "Merge pull request #334 from Bottle360/BD-5187-reload-first-paint-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.25-rc.168",
@@ -979,6 +980,15 @@
             "commit": "b8d3e4856",
             "date": "2026-11-25T21:17:49Z",
             "changelog": "Merge pull request #396 from Bottle360/bump-4.5.29-staging",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.30-rc.206",
+            "zip": "assets/bottle360bridge-4.5.30-rc.206.zip",
+            "sha256": "b6b98022ed27408fc815a22f1ea2fdc568d6b0c6c4cc5ba0bdd54b59389f668b",
+            "commit": "cd48dacf0",
+            "date": "2026-11-29T16:54:20Z",
+            "changelog": "Merge pull request #401 from Bottle360/BD-5055-cart-count-signal-staging",
             "state_migration": false
         }
     ]
