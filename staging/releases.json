@@ -828,7 +828,8 @@
             "commit": "21a4624ac",
             "date": "2026-11-06T18:32:48Z",
             "changelog": "Merge pull request #342 from Bottle360/BD-5206-saved-card-update-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.25-rc.172",
@@ -999,6 +1000,15 @@
             "commit": "8c362fcc0",
             "date": "2026-11-30T19:40:10Z",
             "changelog": "Merge pull request #414 from Bottle360/BD-4852-ship-date-staging",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.31-rc.210",
+            "zip": "assets/bottle360bridge-4.5.31-rc.210.zip",
+            "sha256": "863bddae304527ee5eb144b7647aa41670c3effa8c5b35d2670aa663e98bab32",
+            "commit": "aa5696ec7",
+            "date": "2026-12-01T17:52:54Z",
+            "changelog": "Merge pull request #417 from Bottle360/bump-4.5.30-staging",
             "state_migration": false
         }
     ]
