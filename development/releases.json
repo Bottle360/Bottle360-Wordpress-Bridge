@@ -878,7 +878,8 @@
             "commit": "56dce1002",
             "date": "2026-11-06T23:56:15Z",
             "changelog": "Merge pull request #344 from Bottle360/BD-5206-update-card-use-for-clubs-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.25-dev.173",
@@ -1049,6 +1050,15 @@
             "commit": "190fb3192",
             "date": "2026-12-01T17:49:06Z",
             "changelog": "Merge pull request #416 from Bottle360/bump-4.5.30-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.31-dev.211",
+            "zip": "assets/bottle360bridge-4.5.31-dev.211.zip",
+            "sha256": "697bca18435a60efaf846f8609a2a89217af1b22ee980ad8cad239236f185165",
+            "commit": "cd5c81e3d",
+            "date": "2026-12-04T16:56:47Z",
+            "changelog": "Merge pull request #418 from Bottle360/BD-5426-club-summary-fee-rows-development",
             "state_migration": false
         }
     ]

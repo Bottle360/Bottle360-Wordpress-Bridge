@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.31-dev.209",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/development/assets/bottle360bridge-4.5.31-dev.209.zip",
+    "version": "4.5.31-dev.211",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/development/assets/bottle360bridge-4.5.31-dev.211.zip",
     "requires": "6.3",
     "requires_php": "7.4",
     "tested": "6.7",
-    "sha256": "23cee9370cf3709ec82130204b8cdf768cd071c977d3ad22c5e965ea3f403578",
+    "sha256": "697bca18435a60efaf846f8609a2a89217af1b22ee980ad8cad239236f185165",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs. (development channel)",
-        "changelog": "development 4.5.31-dev.209\nMerge pull request #416 from Bottle360/bump-4.5.30-development"
+        "changelog": "development 4.5.31-dev.211\nMerge pull request #418 from Bottle360/BD-5426-club-summary-fee-rows-development"
     },
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-04"
 }
