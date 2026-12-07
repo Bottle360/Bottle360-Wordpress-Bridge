@@ -888,7 +888,8 @@
             "commit": "487581e36",
             "date": "2026-11-09T16:28:48Z",
             "changelog": "Merge pull request #350 from Bottle360/pourup-book-widget-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.26-dev.175",
@@ -1059,6 +1060,15 @@
             "commit": "cd5c81e3d",
             "date": "2026-12-04T16:56:47Z",
             "changelog": "Merge pull request #418 from Bottle360/BD-5426-club-summary-fee-rows-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.31-dev.213",
+            "zip": "assets/bottle360bridge-4.5.31-dev.213.zip",
+            "sha256": "20a6db65c601a909a48d71450d3048eaa0c1ce8219bbc9cd08a30fa8846ad6af",
+            "commit": "d4d6c2d8a",
+            "date": "2026-12-07T17:05:42Z",
+            "changelog": "Merge pull request #421 from Bottle360/remove-staging-channel",
             "state_migration": false
         }
     ]
