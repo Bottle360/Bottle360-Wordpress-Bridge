@@ -898,7 +898,8 @@
             "commit": "7839d0a49",
             "date": "2026-11-09T17:41:38Z",
             "changelog": "Merge pull request #355 from Bottle360/bump-4.5.25-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.26-dev.178",
@@ -1069,6 +1070,15 @@
             "commit": "d4d6c2d8a",
             "date": "2026-12-07T17:05:42Z",
             "changelog": "Merge pull request #421 from Bottle360/remove-staging-channel",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.31-dev.215",
+            "zip": "assets/bottle360bridge-4.5.31-dev.215.zip",
+            "sha256": "0a7eb9db406af5e92d71e26b25e9ec3b5039ae0777413fa2cf8c1a650722116d",
+            "commit": "c809d0dc6",
+            "date": "2026-12-07T22:57:59Z",
+            "changelog": "Merge pull request #404 from Bottle360/BD-4425-wallet-tab-name-development",
             "state_migration": false
         }
     ]
