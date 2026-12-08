@@ -888,7 +888,8 @@
             "commit": "58be4b57e",
             "date": "2026-11-12T05:25:50Z",
             "changelog": "Merge pull request #363 from Bottle360/bump-4.5.26-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.27-rc.184",
@@ -1059,6 +1060,15 @@
             "commit": "9690592d8",
             "date": "2026-12-08T22:54:02Z",
             "changelog": "Merge pull request #408 from Bottle360/BD-5317-show-sku-code-staging",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.31-rc.222",
+            "zip": "assets/bottle360bridge-4.5.31-rc.222.zip",
+            "sha256": "7ac1378bf166a7d5d6708c3b96be1829123a0c897eecf4e3361372c132ecba22",
+            "commit": "5885d6cb1",
+            "date": "2026-12-08T23:34:06Z",
+            "changelog": "Merge pull request #426 from Bottle360/BD-5461-cart-link-pre-production",
             "state_migration": false
         }
     ]
