@@ -908,7 +908,8 @@
             "commit": "ba84ed6dc",
             "date": "2026-11-10T04:51:11Z",
             "changelog": "Merge pull request #338 from Bottle360/release-retry-identity-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.26-dev.179",
@@ -1079,6 +1080,15 @@
             "commit": "c809d0dc6",
             "date": "2026-12-07T22:57:59Z",
             "changelog": "Merge pull request #404 from Bottle360/BD-4425-wallet-tab-name-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.31-dev.217",
+            "zip": "assets/bottle360bridge-4.5.31-dev.217.zip",
+            "sha256": "231891c26f8227323f50f963ac27eeb266d4bd7a651d979b3cb11f7c69b8d572",
+            "commit": "5bc614d46",
+            "date": "2026-12-08T22:41:54Z",
+            "changelog": "Merge pull request #428 from Bottle360/BD-5451-checkout-address-development",
             "state_migration": false
         }
     ]
