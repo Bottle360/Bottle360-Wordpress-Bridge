@@ -948,7 +948,8 @@
             "commit": "cf1ecfabe",
             "date": "2026-11-17T18:58:24Z",
             "changelog": "Merge pull request #373 from Bottle360/BD-5044-shipping-discount-visibility-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.27-dev.187",
@@ -1119,6 +1120,15 @@
             "commit": "e34aa9a4c",
             "date": "2026-12-09T17:03:50Z",
             "changelog": "Merge pull request #410 from Bottle360/BD-4900-hide-pickup-address-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-dev.225",
+            "zip": "assets/bottle360bridge-4.5.32-dev.225.zip",
+            "sha256": "5124ea40533bf2b1be86e5c07f3b04188ac8b85c10667d6953d6f6f9810a905b",
+            "commit": "6a7e3cd38",
+            "date": "2026-12-09T20:16:02Z",
+            "changelog": "Merge pull request #431 from Bottle360/bump-4.5.31-development",
             "state_migration": false
         }
     ]
