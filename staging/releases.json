@@ -898,7 +898,8 @@
             "commit": "a365cb2c5",
             "date": "2026-11-15T11:04:50Z",
             "changelog": "Merge pull request #365 from Bottle360/BD-5261-product-seo-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.27-rc.186",
@@ -1069,6 +1070,15 @@
             "commit": "5885d6cb1",
             "date": "2026-12-08T23:34:06Z",
             "changelog": "Merge pull request #426 from Bottle360/BD-5461-cart-link-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.31-rc.224",
+            "zip": "assets/bottle360bridge-4.5.31-rc.224.zip",
+            "sha256": "f189ab347d62e9a64cf5ea35d45bd405ce6f8242781ebfe626d647a6263cc062",
+            "commit": "05a9569d5",
+            "date": "2026-12-09T17:10:18Z",
+            "changelog": "Merge pull request #411 from Bottle360/BD-4900-hide-pickup-address-staging",
             "state_migration": false
         }
     ]
