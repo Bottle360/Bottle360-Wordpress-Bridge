@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.30",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/assets/bottle360bridge-4.5.30.zip",
+    "version": "4.5.31",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/assets/bottle360bridge-4.5.31.zip",
     "requires": "5.2",
     "requires_php": "7.4",
     "tested": "6.7",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs.",
-        "changelog": "What's new in 4.5.30\n- Wine pages can now show a Tech Sheet (PDF) link. It appears under the wine's details whenever a tech sheet is uploaded on that vintage in the Admin Panel, and opens the PDF in a new tab. Wines with no tech sheet look the same as before.\n- If your site has its own cart icon in the header, it can now show how many items are in the cart. The store shares the count with the page, and your web designer can add the badge with a few lines of CSS. Sites using the store's built-in cart button already had this."
+        "changelog": "What's new in 4.5.31\n- Editing your address at checkout to ship to someone else no longer replaces your own saved address. The change is saved as a new address, and your primary and billing addresses stay as they were. Signed-in customers now see both their billing and shipping address at checkout.\n- Club shipment summaries now list each additional fee or tax on its own line (for example a Credit Card Fee), so the lines add up to the total. The total and the charge were already correct.\n- The wallet tab in a member's account now shows your program's name right away, instead of \"WineWallet\" until it is clicked."
     },
     "last_updated": "2026-07-29",
-    "sha256": "a9e831a5129eb3bfb21c32e82e51327531449751392652e78946426d1c6b38d8"
+    "sha256": "630b30592a769595d513c627605bbb9a5d08612200ba15b2500fa8723f7527e7"
 }
