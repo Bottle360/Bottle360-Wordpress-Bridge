@@ -918,7 +918,8 @@
             "commit": "4505f7aba",
             "date": "2026-11-17T21:28:39Z",
             "changelog": "Merge pull request #368 from Bottle360/BD-5253-signin-code-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.27-rc.190",
@@ -1089,6 +1090,15 @@
             "commit": "2f94c69d6",
             "date": "2026-12-09T20:16:16Z",
             "changelog": "Merge pull request #432 from Bottle360/bump-4.5.31-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-rc.228",
+            "zip": "assets/bottle360bridge-4.5.32-rc.228.zip",
+            "sha256": "0d6d0717e688484e4b22493cd796d8e55e31ea2d54df259a4081c46b6bd282c8",
+            "commit": "76a053299",
+            "date": "2026-12-10T23:16:51Z",
+            "changelog": "Merge pull request #434 from Bottle360/BD-5439-billing-name-pre-production",
             "state_migration": false
         }
     ]
