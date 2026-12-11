@@ -978,7 +978,8 @@
             "commit": "b975e4f27",
             "date": "2026-11-19T15:31:03Z",
             "changelog": "Merge pull request #379 from Bottle360/BD-4626-club-customize-submit-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.28-dev.193",
@@ -1149,6 +1150,15 @@
             "commit": "ba2748e16",
             "date": "2026-12-11T15:31:01Z",
             "changelog": "Merge pull request #436 from Bottle360/BD-5507-review-card-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-dev.231",
+            "zip": "assets/bottle360bridge-4.5.32-dev.231.zip",
+            "sha256": "b83f57cf7695b95d8f4e4816660bffe812e3c70e1a8cc1ceddb033452700e1cd",
+            "commit": "3899d82c3",
+            "date": "2026-12-11T20:40:47Z",
+            "changelog": "Merge pull request #439 from Bottle360/BD-5509-review-shipping-development",
             "state_migration": false
         }
     ]
