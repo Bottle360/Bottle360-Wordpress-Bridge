@@ -998,7 +998,8 @@
             "commit": "3d8445998",
             "date": "2026-11-24T16:56:57Z",
             "changelog": "Merge pull request #386 from Bottle360/BD-4825-exists-notice-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.29-dev.197",
@@ -1169,6 +1170,15 @@
             "commit": "b80ba175a",
             "date": "2026-12-11T21:47:36Z",
             "changelog": "Merge pull request #442 from Bottle360/BD-5523-discount-rows-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-dev.235",
+            "zip": "assets/bottle360bridge-4.5.32-dev.235.zip",
+            "sha256": "1e8e74134c6f50902f9ea8eabc347d9f5199efb12b25c0b121a779aa5df46434",
+            "commit": "facd2ea7a",
+            "date": "2026-12-11T23:10:58Z",
+            "changelog": "Merge pull request #448 from Bottle360/BD-5527-step-timeout-development",
             "state_migration": false
         }
     ]
