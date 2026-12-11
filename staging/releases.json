@@ -948,7 +948,8 @@
             "commit": "771491ccc",
             "date": "2026-11-20T14:19:38Z",
             "changelog": "Merge pull request #383 from Bottle360/BD-5315-auth-standard-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.28-rc.196",
@@ -1119,6 +1120,15 @@
             "commit": "31119518f",
             "date": "2026-12-11T20:41:14Z",
             "changelog": "Merge pull request #440 from Bottle360/BD-5509-review-shipping-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-rc.234",
+            "zip": "assets/bottle360bridge-4.5.32-rc.234.zip",
+            "sha256": "d59090d77ed94e550e85e2cc91d5ac340264ac38aafb0af7f16411d24122b6b7",
+            "commit": "870dab58f",
+            "date": "2026-12-11T21:58:03Z",
+            "changelog": "Merge pull request #443 from Bottle360/BD-5523-discount-rows-pre-production",
             "state_migration": false
         }
     ]
