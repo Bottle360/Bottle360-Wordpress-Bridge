@@ -928,7 +928,8 @@
             "commit": "2e631c51f",
             "date": "2026-11-17T21:33:46Z",
             "changelog": "Merge pull request #371 from Bottle360/BD-5289-shipment-pass-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.27-rc.192",
@@ -1099,6 +1100,15 @@
             "commit": "76a053299",
             "date": "2026-12-10T23:16:51Z",
             "changelog": "Merge pull request #434 from Bottle360/BD-5439-billing-name-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-rc.230",
+            "zip": "assets/bottle360bridge-4.5.32-rc.230.zip",
+            "sha256": "74d7b1db5675a05c67cfdfd8ba2cbcfd0e197ecd9c0ff2f036ede5b5535836b5",
+            "commit": "abf0fd10d",
+            "date": "2026-12-11T15:31:13Z",
+            "changelog": "Merge pull request #437 from Bottle360/BD-5507-review-card-pre-production",
             "state_migration": false
         }
     ]
