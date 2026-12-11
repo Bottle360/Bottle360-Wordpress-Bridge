@@ -968,7 +968,8 @@
             "commit": "c0cdd0a38",
             "date": "2026-11-17T21:32:12Z",
             "changelog": "Merge pull request #370 from Bottle360/BD-5289-shipment-pass-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.27-dev.191",
@@ -1139,6 +1140,15 @@
             "commit": "e8e9ed1d0",
             "date": "2026-12-10T23:16:43Z",
             "changelog": "Merge pull request #433 from Bottle360/BD-5439-billing-name-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-dev.229",
+            "zip": "assets/bottle360bridge-4.5.32-dev.229.zip",
+            "sha256": "e7a23d0931cdba61c526c09e94569414378187fb14a2ce546e58612280b79df1",
+            "commit": "ba2748e16",
+            "date": "2026-12-11T15:31:01Z",
+            "changelog": "Merge pull request #436 from Bottle360/BD-5507-review-card-development",
             "state_migration": false
         }
     ]
