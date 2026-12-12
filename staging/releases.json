@@ -978,7 +978,8 @@
             "commit": "5d722ac9b",
             "date": "2026-11-24T18:21:14Z",
             "changelog": "Merge pull request #392 from Bottle360/BD-4626-free-shipping-estimate-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.30-rc.202",
@@ -1149,6 +1150,15 @@
             "commit": "ac894c4af",
             "date": "2026-12-12T18:45:59Z",
             "changelog": "Merge pull request #452 from Bottle360/BD-5528-drawer-stale-summary-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-rc.241",
+            "zip": "assets/bottle360bridge-4.5.32-rc.241.zip",
+            "sha256": "e1581285138007cbf8a6e6095d13f29bbe5a4e8970649217920b6180927f68ee",
+            "commit": "52c3b91f7",
+            "date": "2026-12-12T19:01:18Z",
+            "changelog": "Merge pull request #455 from Bottle360/BD-5531-cart-remove-button-pre-production",
             "state_migration": false
         }
     ]
