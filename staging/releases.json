@@ -968,7 +968,8 @@
             "commit": "fef17e0b1",
             "date": "2026-11-24T18:16:40Z",
             "changelog": "Merge pull request #390 from Bottle360/bump-4.5.28-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.29-rc.200",
@@ -1139,6 +1140,15 @@
             "commit": "9c9952b96",
             "date": "2026-12-11T23:10:58Z",
             "changelog": "Merge pull request #449 from Bottle360/BD-5527-step-timeout-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-rc.239",
+            "zip": "assets/bottle360bridge-4.5.32-rc.239.zip",
+            "sha256": "c5bf0cc8a7d11061ef5a17f18b86fd405a8f90646695f2a89f57356085c46075",
+            "commit": "ac894c4af",
+            "date": "2026-12-12T18:45:59Z",
+            "changelog": "Merge pull request #452 from Bottle360/BD-5528-drawer-stale-summary-pre-production",
             "state_migration": false
         }
     ]

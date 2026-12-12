@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.32-rc.236",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.32-rc.236.zip",
+    "version": "4.5.32-rc.239",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.32-rc.239.zip",
     "requires": "6.3",
     "requires_php": "7.4",
     "tested": "6.7",
-    "sha256": "f925de9a99c69fbae314f2d88c7d7dac11e482500bbd2f8244933c689d6839e5",
+    "sha256": "c5bf0cc8a7d11061ef5a17f18b86fd405a8f90646695f2a89f57356085c46075",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs. (staging channel)",
-        "changelog": "staging 4.5.32-rc.236\nMerge pull request #449 from Bottle360/BD-5527-step-timeout-pre-production"
+        "changelog": "staging 4.5.32-rc.239\nMerge pull request #452 from Bottle360/BD-5528-drawer-stale-summary-pre-production"
     },
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
 }
