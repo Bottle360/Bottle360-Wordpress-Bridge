@@ -1008,7 +1008,8 @@
             "commit": "b7d9b2129",
             "date": "2026-11-24T18:16:14Z",
             "changelog": "Merge pull request #389 from Bottle360/bump-4.5.28-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.29-dev.199",
@@ -1179,6 +1180,15 @@
             "commit": "facd2ea7a",
             "date": "2026-12-11T23:10:58Z",
             "changelog": "Merge pull request #448 from Bottle360/BD-5527-step-timeout-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-dev.237",
+            "zip": "assets/bottle360bridge-4.5.32-dev.237.zip",
+            "sha256": "6b5b6dd692868dc3be0e225adb5b0d6f9726bd5afe419099b17fe18390363174",
+            "commit": "60a717e00",
+            "date": "2026-12-12T00:50:48Z",
+            "changelog": "Merge pull request #445 from Bottle360/ci-embed-channel-development",
             "state_migration": false
         }
     ]
