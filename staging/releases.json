@@ -988,7 +988,8 @@
             "commit": "90530c584",
             "date": "2026-11-25T21:01:14Z",
             "changelog": "Merge pull request #398 from Bottle360/BD-5264-tech-sheet-link-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.30-rc.204",
@@ -1159,6 +1160,15 @@
             "commit": "52c3b91f7",
             "date": "2026-12-12T19:01:18Z",
             "changelog": "Merge pull request #455 from Bottle360/BD-5531-cart-remove-button-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.32-rc.242",
+            "zip": "assets/bottle360bridge-4.5.32-rc.242.zip",
+            "sha256": "3d99ef8c5a6abd7ff2b1fe66efc551d642f033fbacf8ec7a5a678209e840a92a",
+            "commit": "39313e041",
+            "date": "2026-12-14T16:36:45Z",
+            "changelog": "Merge pull request #446 from Bottle360/ci-embed-channel-pre-production",
             "state_migration": false
         }
     ]
