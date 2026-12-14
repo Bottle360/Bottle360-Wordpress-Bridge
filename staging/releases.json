@@ -998,7 +998,8 @@
             "commit": "b8d3e4856",
             "date": "2026-11-25T21:17:49Z",
             "changelog": "Merge pull request #396 from Bottle360/bump-4.5.29-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.30-rc.206",
@@ -1169,6 +1170,15 @@
             "commit": "39313e041",
             "date": "2026-12-14T16:36:45Z",
             "changelog": "Merge pull request #446 from Bottle360/ci-embed-channel-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.33-rc.244",
+            "zip": "assets/bottle360bridge-4.5.33-rc.244.zip",
+            "sha256": "b392a8c39c1421cbdd0f2adbe6d55b5d44d09922a633529383e05fcb9be58b2d",
+            "commit": "775260158",
+            "date": "2026-12-14T17:28:48Z",
+            "changelog": "Merge pull request #462 from Bottle360/bump-4.5.32-pre-production",
             "state_migration": false
         }
     ]
