@@ -1,9 +1,9 @@
 {
-  "version": "4.5.31",
-  "built": "2026-12-09T19:28:53Z",
-  "commit": "45256e7",
+  "version": "4.5.32",
+  "built": "2026-12-14T16:44:17Z",
+  "commit": "d15d46b",
   "loader": "b360-embed.js",
   "loader_url": "https://bottle360.github.io/Bottle360-Wordpress-Bridge/embed/b360-embed.js",
-  "loader_sha256": "fc706eba18de734cd1a115200c9c5791e3d495b3590337639155283ad065a84d",
+  "loader_sha256": "985454fb63453530cfdcc18ec530f5c5f4f74748dfc4cdbdb0aac8fecaf4dc68",
   "chunk_files": 170
 }
