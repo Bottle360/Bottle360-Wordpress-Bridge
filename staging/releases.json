@@ -1028,7 +1028,8 @@
             "commit": "aa5696ec7",
             "date": "2026-12-01T17:52:54Z",
             "changelog": "Merge pull request #417 from Bottle360/bump-4.5.30-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-rc.212",
@@ -1199,6 +1200,15 @@
             "commit": "1c7618c4c",
             "date": "2026-12-14T23:08:24Z",
             "changelog": "Merge pull request #464 from Bottle360/BD-5549-promo-reset-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.33-rc.250",
+            "zip": "assets/bottle360bridge-4.5.33-rc.250.zip",
+            "sha256": "22bf14542ec93568c1b6956974e1a75adf28c78a54933dc84882b4748d377d52",
+            "commit": "aeaa79a0e",
+            "date": "2026-12-14T23:48:16Z",
+            "changelog": "Merge pull request #467 from Bottle360/BD-5548-hover-label-pre-production",
             "state_migration": false
         }
     ]
