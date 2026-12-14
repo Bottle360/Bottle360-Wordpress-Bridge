@@ -1058,7 +1058,8 @@
             "commit": "62789a693",
             "date": "2026-11-30T19:39:46Z",
             "changelog": "Merge pull request #413 from Bottle360/BD-4852-ship-date-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-dev.209",
@@ -1229,6 +1230,15 @@
             "commit": "6196603ba",
             "date": "2026-12-14T21:16:20Z",
             "changelog": "Merge pull request #458 from Bottle360/BD-5537-wallet-name-flash-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.33-dev.247",
+            "zip": "assets/bottle360bridge-4.5.33-dev.247.zip",
+            "sha256": "c6678f0958cf63cf0d8ae59b929aee67fca2ee20ede6a27dbb13f9f24486b12d",
+            "commit": "533203340",
+            "date": "2026-12-14T22:56:45Z",
+            "changelog": "Merge pull request #463 from Bottle360/BD-5549-promo-reset-development",
             "state_migration": false
         }
     ]
