@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.33-rc.244",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.33-rc.244.zip",
+    "version": "4.5.33-rc.246",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.33-rc.246.zip",
     "requires": "6.3",
     "requires_php": "7.4",
     "tested": "6.7",
-    "sha256": "b392a8c39c1421cbdd0f2adbe6d55b5d44d09922a633529383e05fcb9be58b2d",
+    "sha256": "4cb477102f3117c1ff4781de8794f47374ce8cdbb67496008922f08b61c96154",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs. (staging channel)",
-        "changelog": "staging 4.5.33-rc.244\nMerge pull request #462 from Bottle360/bump-4.5.32-pre-production"
+        "changelog": "staging 4.5.33-rc.246\nMerge pull request #459 from Bottle360/BD-5537-wallet-name-flash-pre-production"
     },
     "last_updated": "2026-12-14"
 }

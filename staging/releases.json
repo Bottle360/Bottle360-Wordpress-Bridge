@@ -1008,7 +1008,8 @@
             "commit": "cd48dacf0",
             "date": "2026-11-29T16:54:20Z",
             "changelog": "Merge pull request #401 from Bottle360/BD-5055-cart-count-signal-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.30-rc.208",
@@ -1179,6 +1180,15 @@
             "commit": "775260158",
             "date": "2026-12-14T17:28:48Z",
             "changelog": "Merge pull request #462 from Bottle360/bump-4.5.32-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.33-rc.246",
+            "zip": "assets/bottle360bridge-4.5.33-rc.246.zip",
+            "sha256": "4cb477102f3117c1ff4781de8794f47374ce8cdbb67496008922f08b61c96154",
+            "commit": "1cb2c14aa",
+            "date": "2026-12-14T21:16:14Z",
+            "changelog": "Merge pull request #459 from Bottle360/BD-5537-wallet-name-flash-pre-production",
             "state_migration": false
         }
     ]
