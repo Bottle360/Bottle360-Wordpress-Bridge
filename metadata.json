@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.32",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/assets/bottle360bridge-4.5.32.zip",
+    "version": "4.5.33",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/assets/bottle360bridge-4.5.33.zip",
     "requires": "5.2",
     "requires_php": "7.4",
     "tested": "6.7",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs.",
-        "changelog": "What's new in 4.5.32\n- Guests at checkout can now give the billing address its own name, separate from the contact name. Useful when the person paying is not the person receiving the order.\n- The Review step now shows the card that was just entered, with its brand and last four digits, so shoppers can confirm it before placing the order.\n- After a page reload, the Review step still names the chosen shipping method instead of showing \"Shipping method pending\".\n- Abandoned cart links can now open the cart on your own website's store. Off by default; contact Bottle360 support to turn it on.\n- New Studio setting: show the SKU code in the cart, at checkout, and on the product page. Useful when several products share a name. Off by default.\n- New Studio setting: hide the pickup location's address when a member joins a club. The address is shown by default, as before.\n- The ship date picker at checkout now starts on today and only moves later. A new Studio setting lets you turn the picker off, so every order ships from the day it was placed."
+        "changelog": "What's new in 4.5.33\n- Checkout no longer shows \"Unable to connect to the store service\" when a carrier is slow to return shipping rates. The Address and Shipping steps now wait for the carriers, and if one does time out the message says so.\n- The cart and checkout now name the promo code on the discount line, so shoppers can see which discount came from their code. The cart drawer also keeps the products in view while the promo panel is open.\n- The cart drawer no longer shows a leftover summary, such as \"Subtotal $0.00\", from an earlier cart.\n- A rejected promo code and its error message now clear when the cart is emptied.\n- Button labels stay readable on hover for stores with light button colors.\n- The account page's wallet tab no longer shows \"WineWallet\" for a moment before your own name for it."
     },
     "last_updated": "2026-07-29",
-    "sha256": "65d6b3a5f5622ea49d02dc0df1ec5e79a10165ef903d9141e163bdd80d67ccf9"
+    "sha256": "a91df7be975368ef07d6e5be49a0fbe66cff181913d1fc47d14d8669ee6b8e21"
 }
