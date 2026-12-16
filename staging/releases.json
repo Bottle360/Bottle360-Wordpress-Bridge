@@ -1038,7 +1038,8 @@
             "commit": "57e6e95ae",
             "date": "2026-12-04T16:56:53Z",
             "changelog": "Merge pull request #419 from Bottle360/BD-5426-club-summary-fee-rows-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-rc.214",
@@ -1209,6 +1210,15 @@
             "commit": "aeaa79a0e",
             "date": "2026-12-14T23:48:16Z",
             "changelog": "Merge pull request #467 from Bottle360/BD-5548-hover-label-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.33-rc.252",
+            "zip": "assets/bottle360bridge-4.5.33-rc.252.zip",
+            "sha256": "6fc45455440ce4479aecca6c59c8addb10ca147284f2c52a8bbcf0b3ebc43bc0",
+            "commit": "eeee791eb",
+            "date": "2026-12-16T21:16:22Z",
+            "changelog": "BD-5568: Show why no delivery method is offered at checkout (#471)",
             "state_migration": false
         }
     ]
