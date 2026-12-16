@@ -1078,7 +1078,8 @@
             "commit": "cd5c81e3d",
             "date": "2026-12-04T16:56:47Z",
             "changelog": "Merge pull request #418 from Bottle360/BD-5426-club-summary-fee-rows-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-dev.213",
@@ -1249,6 +1250,15 @@
             "commit": "c7b36dcca",
             "date": "2026-12-14T23:48:00Z",
             "changelog": "Merge pull request #466 from Bottle360/BD-5548-hover-label-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.33-dev.251",
+            "zip": "assets/bottle360bridge-4.5.33-dev.251.zip",
+            "sha256": "a7493aa4ea8b90df7a1f1e7db89dc6db6dc3afdcb32f6d3b8e3934a3e0df5f88",
+            "commit": "f188ad39c",
+            "date": "2026-12-16T21:15:34Z",
+            "changelog": "Merge pull request #470 from Bottle360/BD-5568-merge-dev",
             "state_migration": false
         }
     ]
