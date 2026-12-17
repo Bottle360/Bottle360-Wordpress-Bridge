@@ -1048,7 +1048,8 @@
             "commit": "06897b59c",
             "date": "2026-12-07T17:06:36Z",
             "changelog": "Merge pull request #422 from Bottle360/staging-to-preprod",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-rc.216",
@@ -1219,6 +1220,15 @@
             "commit": "eeee791eb",
             "date": "2026-12-16T21:16:22Z",
             "changelog": "BD-5568: Show why no delivery method is offered at checkout (#471)",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-rc.255",
+            "zip": "assets/bottle360bridge-4.5.34-rc.255.zip",
+            "sha256": "85aa2668478aff3f5542505aa3883ef4dbba280677bbc43bb5b41d14eb0e11f4",
+            "commit": "980e8c6d9",
+            "date": "2026-12-17T16:47:14Z",
+            "changelog": "Merge pull request #474 from Bottle360/bump-4.5.33-pre-production",
             "state_migration": false
         }
     ]

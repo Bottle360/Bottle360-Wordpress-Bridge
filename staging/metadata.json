@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.33-rc.252",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.33-rc.252.zip",
+    "version": "4.5.34-rc.255",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.34-rc.255.zip",
     "requires": "6.3",
     "requires_php": "7.4",
     "tested": "6.7",
-    "sha256": "6fc45455440ce4479aecca6c59c8addb10ca147284f2c52a8bbcf0b3ebc43bc0",
+    "sha256": "85aa2668478aff3f5542505aa3883ef4dbba280677bbc43bb5b41d14eb0e11f4",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs. (staging channel)",
-        "changelog": "staging 4.5.33-rc.252\nBD-5568: Show why no delivery method is offered at checkout (#471)"
+        "changelog": "staging 4.5.34-rc.255\nMerge pull request #474 from Bottle360/bump-4.5.33-pre-production"
     },
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-17"
 }
