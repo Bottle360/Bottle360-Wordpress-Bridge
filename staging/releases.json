@@ -1058,7 +1058,8 @@
             "commit": "5e3de7377",
             "date": "2026-12-07T23:13:20Z",
             "changelog": "Merge pull request #405 from Bottle360/BD-4425-wallet-tab-name-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-rc.218",
@@ -1229,6 +1230,15 @@
             "commit": "980e8c6d9",
             "date": "2026-12-17T16:47:14Z",
             "changelog": "Merge pull request #474 from Bottle360/bump-4.5.33-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-rc.256",
+            "zip": "assets/bottle360bridge-4.5.34-rc.256.zip",
+            "sha256": "16a438261aa741621998677a90858f64ada659cfd60c8f3467809e5a52273680",
+            "commit": "85e3faf24",
+            "date": "2026-12-17T16:54:11Z",
+            "changelog": "Merge pull request #476 from Bottle360/BD-5459-staff-cart-link-pre-production",
             "state_migration": false
         }
     ]
