@@ -1098,7 +1098,8 @@
             "commit": "c809d0dc6",
             "date": "2026-12-07T22:57:59Z",
             "changelog": "Merge pull request #404 from Bottle360/BD-4425-wallet-tab-name-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-dev.217",
@@ -1269,6 +1270,15 @@
             "commit": "67c5f2802",
             "date": "2026-12-17T16:30:54Z",
             "changelog": "Merge pull request #475 from Bottle360/BD-5459-staff-cart-link-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-dev.254",
+            "zip": "assets/bottle360bridge-4.5.34-dev.254.zip",
+            "sha256": "6ac3a16b4388f342102cd222fe8e6f9629bcf2b28639f766eee8fa9aad9240fa",
+            "commit": "ba2ffac68",
+            "date": "2026-12-17T16:40:08Z",
+            "changelog": "Merge pull request #473 from Bottle360/bump-4.5.33-development",
             "state_migration": false
         }
     ]
