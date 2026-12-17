@@ -1068,7 +1068,8 @@
             "commit": "414b2b089",
             "date": "2026-12-08T22:43:04Z",
             "changelog": "Merge pull request #430 from Bottle360/BD-5451-checkout-address-pre-production",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-rc.220",
@@ -1239,6 +1240,15 @@
             "commit": "85e3faf24",
             "date": "2026-12-17T16:54:11Z",
             "changelog": "Merge pull request #476 from Bottle360/BD-5459-staff-cart-link-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-rc.258",
+            "zip": "assets/bottle360bridge-4.5.34-rc.258.zip",
+            "sha256": "9a1fc09d386560909f3e50e3f819d66d6f1fd62309aabdf02f9519dae9a770e3",
+            "commit": "756bb383f",
+            "date": "2026-12-17T21:53:31Z",
+            "changelog": "Merge pull request #479 from Bottle360/BD-5581-section-headings-pre-production",
             "state_migration": false
         }
     ]
