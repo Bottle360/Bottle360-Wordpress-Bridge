@@ -1118,7 +1118,8 @@
             "commit": "6e9e9bd2d",
             "date": "2026-12-08T22:53:33Z",
             "changelog": "Merge pull request #407 from Bottle360/BD-5317-show-sku-code-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-dev.221",
@@ -1289,6 +1290,15 @@
             "commit": "c7a750d4b",
             "date": "2026-12-17T21:49:26Z",
             "changelog": "Merge pull request #478 from Bottle360/BD-5581-section-headings-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-dev.259",
+            "zip": "assets/bottle360bridge-4.5.34-dev.259.zip",
+            "sha256": "b37fd3d8d846789501eea24e18c8239a0a188f1125f73e50b4cbe6b009d2cd89",
+            "commit": "66311ca0c",
+            "date": "2026-12-18T07:35:54Z",
+            "changelog": "Merge pull request #481 from Bottle360/BD-5588-cart-upsell-messages-development",
             "state_migration": false
         }
     ]
