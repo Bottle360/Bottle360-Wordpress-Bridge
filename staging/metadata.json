@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.34-rc.258",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.34-rc.258.zip",
+    "version": "4.5.34-rc.260",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.34-rc.260.zip",
     "requires": "6.3",
     "requires_php": "7.4",
     "tested": "6.7",
-    "sha256": "9a1fc09d386560909f3e50e3f819d66d6f1fd62309aabdf02f9519dae9a770e3",
+    "sha256": "dd511384e5e23cd24819fa1239477863c6259993b9d0af773d9b9734491c9c56",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs. (staging channel)",
-        "changelog": "staging 4.5.34-rc.258\nMerge pull request #479 from Bottle360/BD-5581-section-headings-pre-production"
+        "changelog": "staging 4.5.34-rc.260\nMerge pull request #482 from Bottle360/BD-5588-cart-upsell-messages-pre-production"
     },
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-18"
 }
