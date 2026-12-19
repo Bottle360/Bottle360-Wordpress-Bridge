@@ -1088,7 +1088,8 @@
             "commit": "5885d6cb1",
             "date": "2026-12-08T23:34:06Z",
             "changelog": "Merge pull request #426 from Bottle360/BD-5461-cart-link-pre-production",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.31-rc.224",
@@ -1259,6 +1260,15 @@
             "commit": "3e25fd22f",
             "date": "2026-12-18T07:36:24Z",
             "changelog": "Merge pull request #482 from Bottle360/BD-5588-cart-upsell-messages-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-rc.262",
+            "zip": "assets/bottle360bridge-4.5.34-rc.262.zip",
+            "sha256": "37b6bb17d1cdabf7b982ab62ae241b14e0a3fbc22dc338ad2201d5830ea2d7e3",
+            "commit": "b60d1888b",
+            "date": "2026-12-19T02:01:20Z",
+            "changelog": "Merge pull request #493 from Bottle360/BD-5576-klaviyo-events-pre-production",
             "state_migration": false
         }
     ]
