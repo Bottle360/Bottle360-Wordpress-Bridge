@@ -1108,7 +1108,8 @@
             "commit": "2f94c69d6",
             "date": "2026-12-09T20:16:16Z",
             "changelog": "Merge pull request #432 from Bottle360/bump-4.5.31-pre-production",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-rc.228",
@@ -1279,6 +1280,15 @@
             "commit": "22e4310a0",
             "date": "2026-12-21T17:10:04Z",
             "changelog": "Merge pull request #496 from Bottle360/BD-5605-ship-to-name-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-rc.266",
+            "zip": "assets/bottle360bridge-4.5.34-rc.266.zip",
+            "sha256": "f44fa160a5b0e7954f250b3ca79d04562a9bd39b63f9a5d6db8f6109555e84c3",
+            "commit": "040996b5f",
+            "date": "2026-12-21T18:46:29Z",
+            "changelog": "Merge pull request #499 from Bottle360/BD-5442-multi-option-card-pre-production",
             "state_migration": false
         }
     ]
