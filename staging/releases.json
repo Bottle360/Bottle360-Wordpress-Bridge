@@ -1098,7 +1098,8 @@
             "commit": "05a9569d5",
             "date": "2026-12-09T17:10:18Z",
             "changelog": "Merge pull request #411 from Bottle360/BD-4900-hide-pickup-address-staging",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-rc.226",
@@ -1269,6 +1270,15 @@
             "commit": "b60d1888b",
             "date": "2026-12-19T02:01:20Z",
             "changelog": "Merge pull request #493 from Bottle360/BD-5576-klaviyo-events-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-rc.264",
+            "zip": "assets/bottle360bridge-4.5.34-rc.264.zip",
+            "sha256": "980b15b5e1200fb2e833816b66640f9f0073e0b49f6ed816d87a98e6299b8bfe",
+            "commit": "22e4310a0",
+            "date": "2026-12-21T17:10:04Z",
+            "changelog": "Merge pull request #496 from Bottle360/BD-5605-ship-to-name-pre-production",
             "state_migration": false
         }
     ]
