@@ -1168,7 +1168,8 @@
             "commit": "ba2748e16",
             "date": "2026-12-11T15:31:01Z",
             "changelog": "Merge pull request #436 from Bottle360/BD-5507-review-card-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-dev.231",
@@ -1339,6 +1340,15 @@
             "commit": "e1a87b77d",
             "date": "2026-12-22T00:09:13Z",
             "changelog": "Merge pull request #501 from Bottle360/BD-4965-global-address-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.34-dev.269",
+            "zip": "assets/bottle360bridge-4.5.34-dev.269.zip",
+            "sha256": "2808fc18724186e294886f1abbfb226e8cbee2e7bd509734ba52fac471369307",
+            "commit": "b200284c2",
+            "date": "2026-12-23T00:27:40Z",
+            "changelog": "Merge pull request #507 from Bottle360/BD-5576-klaviyo-thenable-development",
             "state_migration": false
         }
     ]
