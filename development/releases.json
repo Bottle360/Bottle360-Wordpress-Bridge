@@ -1208,7 +1208,8 @@
             "commit": "60a717e00",
             "date": "2026-12-12T00:50:48Z",
             "changelog": "Merge pull request #445 from Bottle360/ci-embed-channel-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-dev.238",
@@ -1379,6 +1380,15 @@
             "commit": "7f2c1a5c4",
             "date": "2026-12-28T16:36:18Z",
             "changelog": "Merge pull request #511 from Bottle360/BD-5626-club-pickup-billing-address-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.274",
+            "zip": "assets/bottle360bridge-4.5.35-dev.274.zip",
+            "sha256": "abdb708ef64c11175d2b897a1e77e291b868f4426f39f28414b877816a24b700",
+            "commit": "4e23cdffd",
+            "date": "2026-12-28T16:41:16Z",
+            "changelog": "Merge pull request #509 from Bottle360/bump-4.5.34-development",
             "state_migration": false
         }
     ]
