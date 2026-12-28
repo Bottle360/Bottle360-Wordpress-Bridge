@@ -1138,7 +1138,8 @@
             "commit": "31119518f",
             "date": "2026-12-11T20:41:14Z",
             "changelog": "Merge pull request #440 from Bottle360/BD-5509-review-shipping-pre-production",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-rc.234",
@@ -1309,6 +1310,15 @@
             "commit": "41d99110b",
             "date": "2026-12-23T00:28:01Z",
             "changelog": "Merge pull request #508 from Bottle360/BD-5576-klaviyo-thenable-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-rc.275",
+            "zip": "assets/bottle360bridge-4.5.35-rc.275.zip",
+            "sha256": "6d802bd9ce996b5166c94e99982ffa5f6db6e6db77e3f1fd4a6e5a83bd1ce439",
+            "commit": "e13d3322d",
+            "date": "2026-12-28T16:36:49Z",
+            "changelog": "Merge pull request #512 from Bottle360/BD-5626-club-pickup-billing-address-pre-production",
             "state_migration": false
         }
     ]
