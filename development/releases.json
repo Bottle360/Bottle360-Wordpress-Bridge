@@ -1198,7 +1198,8 @@
             "commit": "facd2ea7a",
             "date": "2026-12-11T23:10:58Z",
             "changelog": "Merge pull request #448 from Bottle360/BD-5527-step-timeout-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-dev.237",
@@ -1369,6 +1370,15 @@
             "commit": "e51dad1b8",
             "date": "2026-12-24T19:55:26Z",
             "changelog": "Merge pull request #513 from Bottle360/BD-5618-review-total-changed-development-round2",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.273",
+            "zip": "assets/bottle360bridge-4.5.35-dev.273.zip",
+            "sha256": "850b6e3943d7d4540f2758968144fad56decae0b20b9866202b0b3bd44143eda",
+            "commit": "7f2c1a5c4",
+            "date": "2026-12-28T16:36:18Z",
+            "changelog": "Merge pull request #511 from Bottle360/BD-5626-club-pickup-billing-address-development",
             "state_migration": false
         }
     ]
