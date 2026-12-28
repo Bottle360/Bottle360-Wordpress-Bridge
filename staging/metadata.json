@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.35-rc.275",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.35-rc.275.zip",
+    "version": "4.5.35-rc.276",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/staging/assets/bottle360bridge-4.5.35-rc.276.zip",
     "requires": "6.3",
     "requires_php": "7.4",
     "tested": "6.7",
-    "sha256": "6d802bd9ce996b5166c94e99982ffa5f6db6e6db77e3f1fd4a6e5a83bd1ce439",
+    "sha256": "262d48bb7018ffe33504a2cb59dd1e353d09be324229850e4f55903e4674e648",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs. (staging channel)",
-        "changelog": "staging 4.5.35-rc.275\nMerge pull request #512 from Bottle360/BD-5626-club-pickup-billing-address-pre-production"
+        "changelog": "staging 4.5.35-rc.276\nMerge pull request #510 from Bottle360/bump-4.5.34-pre-production"
     },
     "last_updated": "2026-12-28"
 }
