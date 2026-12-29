@@ -1178,7 +1178,8 @@
             "commit": "52c3b91f7",
             "date": "2026-12-12T19:01:18Z",
             "changelog": "Merge pull request #455 from Bottle360/BD-5531-cart-remove-button-pre-production",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-rc.242",
@@ -1349,6 +1350,15 @@
             "commit": "8c17e7d77",
             "date": "2026-12-29T17:20:30Z",
             "changelog": "Merge pull request #516 from Bottle360/BD-5576-no-started-checkout-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-rc.285",
+            "zip": "assets/bottle360bridge-4.5.35-rc.285.zip",
+            "sha256": "a9b821926dbd116226ea289303e827888d61dca19aae64e66bd30751073ef14a",
+            "commit": "f75e3bd92",
+            "date": "2026-12-29T22:50:09Z",
+            "changelog": "BD-5618: Never charge a card twice for one order, and Review scrolls to the message when Place Order stops (pre-production) (#520)",
             "state_migration": false
         }
     ]
