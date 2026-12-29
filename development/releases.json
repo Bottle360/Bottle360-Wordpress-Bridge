@@ -1238,7 +1238,8 @@
             "commit": "b3f56d374",
             "date": "2026-12-14T17:28:43Z",
             "changelog": "Merge pull request #461 from Bottle360/bump-4.5.32-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.33-dev.245",
@@ -1409,6 +1410,15 @@
             "commit": "749318c73",
             "date": "2026-12-29T17:19:49Z",
             "changelog": "Merge pull request #515 from Bottle360/BD-5576-no-started-checkout-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.281",
+            "zip": "assets/bottle360bridge-4.5.35-dev.281.zip",
+            "sha256": "2942708d7aee232d7b2c9c3ca7d0a7298ca989a03bd8efb2a0703069d4b9d811",
+            "commit": "d177fe11a",
+            "date": "2026-12-29T17:36:59Z",
+            "changelog": "Merge pull request #517 from Bottle360/BD-5488-zip4-development",
             "state_migration": false
         }
     ]
