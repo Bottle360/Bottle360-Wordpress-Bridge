@@ -1218,7 +1218,8 @@
             "commit": "3aad1829a",
             "date": "2026-12-12T18:45:56Z",
             "changelog": "Merge pull request #451 from Bottle360/BD-5528-drawer-stale-summary-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.32-dev.240",
@@ -1389,6 +1390,15 @@
             "commit": "4e23cdffd",
             "date": "2026-12-28T16:41:16Z",
             "changelog": "Merge pull request #509 from Bottle360/bump-4.5.34-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.277",
+            "zip": "assets/bottle360bridge-4.5.35-dev.277.zip",
+            "sha256": "0e3f072271ea33f30e4273dfb97821fb04eb7707eac08e02fce90e77a63b53ce",
+            "commit": "ee215678f",
+            "date": "2026-12-29T14:20:40Z",
+            "changelog": "Merge pull request #518 from Bottle360/BD-5618-review-total-changed-development-round3",
             "state_migration": false
         }
     ]
