@@ -1228,7 +1228,8 @@
             "commit": "ce8c739af",
             "date": "2026-12-12T19:01:09Z",
             "changelog": "Merge pull request #454 from Bottle360/BD-5531-cart-remove-button-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.33-dev.243",
@@ -1399,6 +1400,15 @@
             "commit": "ee215678f",
             "date": "2026-12-29T14:20:40Z",
             "changelog": "Merge pull request #518 from Bottle360/BD-5618-review-total-changed-development-round3",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.279",
+            "zip": "assets/bottle360bridge-4.5.35-dev.279.zip",
+            "sha256": "1dcc883255318034fd9aa39d972d66d12bd70eec366e5db569d3ced7e9b45bb1",
+            "commit": "749318c73",
+            "date": "2026-12-29T17:19:49Z",
+            "changelog": "Merge pull request #515 from Bottle360/BD-5576-no-started-checkout-development",
             "state_migration": false
         }
     ]
