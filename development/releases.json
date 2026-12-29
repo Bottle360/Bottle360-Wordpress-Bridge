@@ -1248,7 +1248,8 @@
             "commit": "6196603ba",
             "date": "2026-12-14T21:16:20Z",
             "changelog": "Merge pull request #458 from Bottle360/BD-5537-wallet-name-flash-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.33-dev.247",
@@ -1419,6 +1420,15 @@
             "commit": "d177fe11a",
             "date": "2026-12-29T17:36:59Z",
             "changelog": "Merge pull request #517 from Bottle360/BD-5488-zip4-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.282",
+            "zip": "assets/bottle360bridge-4.5.35-dev.282.zip",
+            "sha256": "9a67132af8a1e895af603905f52fc6e1feaca93f19e2b3002ba9fffd2dbb4d42",
+            "commit": "1d972a7ba",
+            "date": "2026-12-29T18:13:33Z",
+            "changelog": "Merge pull request #521 from Bottle360/BD-5621-gift-card-message-development",
             "state_migration": false
         }
     ]
