@@ -1278,7 +1278,8 @@
             "commit": "f188ad39c",
             "date": "2026-12-16T21:15:34Z",
             "changelog": "Merge pull request #470 from Bottle360/BD-5568-merge-dev",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.34-dev.253",
@@ -1449,6 +1450,15 @@
             "commit": "e0535b91c",
             "date": "2026-12-29T21:44:28Z",
             "changelog": "Merge pull request #514 from Bottle360/BD-5619-gift-card-amount-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.286",
+            "zip": "assets/bottle360bridge-4.5.35-dev.286.zip",
+            "sha256": "f76cf2e8b5d5485aa0f8a85387820644bfc2a1911c1965161d8840ce70e009f6",
+            "commit": "ee807c23f",
+            "date": "2026-12-30T17:17:27Z",
+            "changelog": "Merge pull request #528 from Bottle360/BD-5605-follow-fix-development",
             "state_migration": false
         }
     ]
