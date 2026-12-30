@@ -1,15 +1,15 @@
 {
     "name": "Bottle360 Bridge",
     "slug": "bottle360bridge",
-    "version": "4.5.34",
-    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/assets/bottle360bridge-4.5.34.zip",
+    "version": "4.5.35",
+    "download_url": "https://Bottle360.github.io/Bottle360-Wordpress-Bridge/assets/bottle360bridge-4.5.35.zip",
     "requires": "5.2",
     "requires_php": "7.4",
     "tested": "6.7",
     "sections": {
         "description": "Integration between WordPress and Bottle360 e-commerce APIs.",
-        "changelog": "What's new in 4.5.34\n- Products with more than one option, such as gift cards in several amounts, now show the price and how many options there are on the store page, for example \"$75.00 \u00b7 8 options\", instead of the first option's name.\n- New [b360_book] shortcode: puts the PourUp booking sheet on your site so guests can book a tasting without leaving it, styled from your Styling Studio. It also works in a Squarespace code block.\n- When no delivery method is available for an address, checkout now says why, for example a club-only wine or too few bottles left, instead of only \"No shipping methods available for this address.\" If pickup is offered, it suggests switching to pickup.\n- A cart your team builds for a customer in the Admin Panel and sends with Email Cart Link now opens only for that customer. If they aren't signed in, the store asks them to sign in and then shows the cart."
+        "changelog": "What's new in 4.5.35\n- If you use Klaviyo, your store can now send shopping activity to it: when a shopper views a wine and when they add one to the cart, with the wine's name, price, SKU and link. Use it to build browse and cart reminder emails. It is off until we turn it on for your store, and your site needs Klaviyo's own script installed."
     },
     "last_updated": "2026-07-29",
-    "sha256": "2d1448929ddded18b974878c8ac9156254117849a30286cdf23a060281831793"
+    "sha256": "4ca8e4f6ba284e032af03bca0b614ad8803abada87b4d80ce5f3e421bb5f77fd"
 }
