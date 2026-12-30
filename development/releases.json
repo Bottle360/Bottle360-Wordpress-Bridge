@@ -1288,7 +1288,8 @@
             "commit": "67c5f2802",
             "date": "2026-12-17T16:30:54Z",
             "changelog": "Merge pull request #475 from Bottle360/BD-5459-staff-cart-link-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.34-dev.254",
@@ -1459,6 +1460,15 @@
             "commit": "ee807c23f",
             "date": "2026-12-30T17:17:27Z",
             "changelog": "Merge pull request #528 from Bottle360/BD-5605-follow-fix-development",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.35-dev.288",
+            "zip": "assets/bottle360bridge-4.5.35-dev.288.zip",
+            "sha256": "39d7315e5510eb1dbb69b6284183a4f6c572354f5576cb57c4ed04257a63975b",
+            "commit": "a653cdc5b",
+            "date": "2026-12-30T18:36:31Z",
+            "changelog": "Merge pull request #526 from Bottle360/BD-5600-discount-price-development",
             "state_migration": false
         }
     ]
