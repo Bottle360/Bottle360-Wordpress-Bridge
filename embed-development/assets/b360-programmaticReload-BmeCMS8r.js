@@ -1,0 +1,1 @@
+var e=!1;function t(){e=!0}function n(){return e}function r(){t(),window.location.reload()}export{r as n,n as t};
