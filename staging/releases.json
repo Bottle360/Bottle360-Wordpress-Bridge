@@ -1208,7 +1208,8 @@
             "commit": "1cb2c14aa",
             "date": "2026-12-14T21:16:14Z",
             "changelog": "Merge pull request #459 from Bottle360/BD-5537-wallet-name-flash-pre-production",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.33-rc.248",
@@ -1379,6 +1380,15 @@
             "commit": "9a286eb8b",
             "date": "2026-12-30T18:36:41Z",
             "changelog": "Merge pull request #531 from Bottle360/BD-5591-cart-signin-pre-production",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.36-rc.292",
+            "zip": "assets/bottle360bridge-4.5.36-rc.292.zip",
+            "sha256": "92fd178d719827e65faed635bffc370024cde69df18601637163aef1c04c755d",
+            "commit": "4bb41d312",
+            "date": "2026-12-31T00:46:33Z",
+            "changelog": "Merge pull request #535 from Bottle360/bump-4.5.35-pre-production",
             "state_migration": false
         }
     ]
