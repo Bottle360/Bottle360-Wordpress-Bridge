@@ -1308,7 +1308,8 @@
             "commit": "c7a750d4b",
             "date": "2026-12-17T21:49:26Z",
             "changelog": "Merge pull request #478 from Bottle360/BD-5581-section-headings-development",
-            "state_migration": false
+            "state_migration": false,
+            "zip_pruned": true
         },
         {
             "version": "4.5.34-dev.259",
@@ -1479,6 +1480,15 @@
             "commit": "5e55bcb57",
             "date": "2026-12-30T18:57:15Z",
             "changelog": "Merge pull request #533 from Bottle360/BD-5618-review-total-changed-development-round5",
+            "state_migration": false
+        },
+        {
+            "version": "4.5.36-dev.291",
+            "zip": "assets/bottle360bridge-4.5.36-dev.291.zip",
+            "sha256": "fac6ea569533c9696c79fa72dd95b2663fa962c2f57c8c91fbc87c71ac033cd7",
+            "commit": "253074dec",
+            "date": "2026-12-31T00:46:39Z",
+            "changelog": "Merge pull request #534 from Bottle360/bump-4.5.35-development",
             "state_migration": false
         }
     ]
